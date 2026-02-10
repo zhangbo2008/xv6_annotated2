@@ -1,0 +1,8 @@
+formatting:
+	need to fix PAGEBREAK mechanism
+
+sh:
+	can't always runcmd in child -- breaks cd.
+	maybe should hard-code PATH=/ ?
+
+# 这个文件是记录一些bug的文档.
